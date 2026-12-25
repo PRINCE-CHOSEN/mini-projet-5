@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierre - Feuille - Ciseaux</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <main class="gameContainer">
+        <h1>Pierre – Feuille – Ciseaux</h1>
+        <p>Choisissez un geste pour jouer contre l’ordinateur.</p>
+
+        <section class="scores">
+            <div><h2>Joueur</h2><span id="playerScore">0</span></div>
+            <div><h2>Ordinateur</h2><span id="computerScore">0</span></div>
+        </section>
+
+        <section class="choix">
+            <button id="rockButton" onclick="jouer('pierre')">✊ Pierre</button>
+            <button id="paperButton" onclick="jouer('feuille')">✋ Feuille</button>
+            <button id="scissorsButton" onclick="jouer('ciseaux')">✌️ Ciseaux</button>
+        </section>
+
+        <section class="resultats">
+            <p>Votre choix : <span id="playerChoice">—</span></p>
+            <p>Choix de l’ordinateur : <span id="computerChoice">—</span></p>
+            <p id="gameResult">À vous de jouer !</p>
+            <p id="messageFinal"></p>
+        </section>
+
+        <button id="resetButton" onclick="reinitialiser()">Réinitialiser</button>
+
+        <section class="historique">
+            <h2>Historique des manches</h2>
+            <p id="history">Aucune manche jouée.</p>
+        </section>
+    </main>
+</body>
+</html>
